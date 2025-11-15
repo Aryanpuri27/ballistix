@@ -5,7 +5,6 @@ from ballistics_model import BallisticsModel
 import plotly.express as px
 import plotly.graph_objects as go
 from bullet_visualizer import BulletVisualizer
-import cv2
 
 def load_data():
     """Load and prepare the ballistics data"""
